@@ -134,7 +134,7 @@ Examples:
       -predecessor=FILE
  	Sets the tickler until the matching file(s) are done.
 
-Examples:
+Example(s):
 
     text.md
 
@@ -142,7 +142,7 @@ Examples:
 
     .2015-01-08 text.md
 
-
+---
 
     picture.jpg
 
@@ -150,14 +150,15 @@ Examples:
 
     .2015-02-04 picture.jpg
 
+---
 
-    Schritt 1
-    Schritt 2
+    step 1
+    step 2
 
-    ftd tickler -p "Schritt 1" "Schritt 2"
+    ftd tickler -p "step 1" "step 2"
 
-    Schritt 1 @id(2455)
-    .@pre(2455) Schritt 2
+    step 1 @id(2455)
+    .@pre(2455) step 2
 
 
 
@@ -168,8 +169,7 @@ This action does not modify files, it only shows matching files.
 
     ftd list [OPTIONS] [CONTEXTS]
 
-
-Examples:
+Example(s):
 
     text @Peter .md
     text2.md
@@ -180,32 +180,23 @@ Examples:
     text @Peter .md
     text3 @Peter.md
 
+---
 
     text @Peter @web.md
     text1 @Peter.md
 
     ftd list Peter web
 
-
     text @Peter @web.md
-
-
-
 
 Add context
 -----------
 
-Adds the given context to the file if not set so far.
+Adds the given context to the file if not set so far. Separate multiple context to add by comma.
 
-    ftd context [CONTEXT] [OPTIONS] [FILES]
+    ftd context [CONTEXT] [OPTIONS] <path to file(s)/folder(s)|#<index of task>|name of task>
 
-    Options:
-      -c CONTEXT, 	--context=CONTEXTS 	Fügt einen weiteren Context hinzu.
-
-
-Examples:
-    
-
+Example(s):
 
     text.md
 
@@ -213,12 +204,11 @@ Examples:
 
     text @Peter .md
 
-
-
+---
 
     text.md
 
-    ftd context Peter -c web text.md
+    ftd context Peter,web text.md
 
     text @Peter @web .md
 
@@ -226,9 +216,9 @@ Examples:
 Remove context
 --------------
 
+Deletes a context from the given file(s). Separate multiple context to add by comma.
 
-
-    ftd uncont [CONTEXT] [FILES]		Löscht Kontext wenn vorhanden.
+    ftd uncont [CONTEXT] <path to file(s)/folder(s)|#<index of task>|name of task>
 
 
 
@@ -242,7 +232,7 @@ Verifies system
     ftd check 
 
 
-Example:
+Example(s):
 
 Given it is january, the 8th 2015.
 
@@ -269,14 +259,13 @@ Moves the given file into the INBOX. If given file does not exist, a new one is 
     ftd inbox [FILE]
 
 
-Examples:
+Example(s):
 
     ftd inbox "Hello World.txt"
 
     INBOX/Hello World.txt
 
-
-
+---
 
     ~/text.md
     INBOX/
