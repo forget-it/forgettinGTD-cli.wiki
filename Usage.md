@@ -69,9 +69,7 @@ Examples:
 
     x 2015-02-24 text.md
 
-
-
-
+---
 
     Remember the Milk
 
@@ -79,9 +77,7 @@ Examples:
 
     x 2014-05-30 Remember the Milk
 
-
-
-
+---
 
     table.xls
     picture.png
@@ -90,8 +86,6 @@ Examples:
 
     x table.xls
     x picture.png
-
-
 
 Unmark files or tasks as done
 -----------------------------
