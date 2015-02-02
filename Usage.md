@@ -22,6 +22,9 @@ If you don't want or don't have the time to read the forgettinGTD ruleset, here 
  
 Parameters
 ==========
+
+Paramters are optional and can be combined. They change the overall behaviour of the script.
+
     -c
       Color mode
     -f
