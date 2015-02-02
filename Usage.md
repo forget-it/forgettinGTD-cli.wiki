@@ -22,22 +22,22 @@ If you don't want or don't have the time to read the forgettinGTD ruleset, here 
  
 Parameters
 ==========
-  -c
-    Color mode
-  -f
-    Forces actions without confirmation or interactive input
-  -h
-    Display a short help message; same as action "shorthelp"
-   -p
-     Plain mode turns off colors
-   -e
-     Emulates the actions taken by the script without doing any modification
-   -v
-     Verbose mode turns on confirmation messages
-   -vv
-     Extra verbose mode prints some debugging information and additional help text
-   -V
-     Displays version, license and credits
+    -c
+      Color mode
+    -f
+      Forces actions without confirmation or interactive input
+    -h
+      Display a short help message; same as action "shorthelp"
+     -p
+       Plain mode turns off colors
+     -e
+       Emulates the actions taken by the script without doing any modification
+     -v
+       Verbose mode turns on confirmation messages
+     -vv
+       Extra verbose mode prints some debugging information and additional help text
+     -V
+       Displays version, license and credits
 
 Actions
 =======
