@@ -1,7 +1,5 @@
 Introduction
 ============
-
-This list does not describe the current featureset of the script, this list describes the first version we will release. See it more a requirements document in form of a documentation :-)   
  
 `ftd` allows to perform actions based on the forgettinGTD ruleset.
 Call `ftd -h` to get some help.  
@@ -46,7 +44,8 @@ Parameters are optional and can be combined. They change the overall behaviour o
 Actions
 =======
 
-Actions are performed on the tasks and/or files which are mentioned in the subsequent commandline arguments. Also actions can have optional parameters.
+Actions are performed on the tasks and/or files which are mentioned in the subsequent commandline arguments. Also actions can have optional parameters.  
+This list does not describe the current featureset of the script, this list describes the first version we will release. See it more a requirements document in form of a documentation.  
 
 Mark file or task as done
 -----------------
