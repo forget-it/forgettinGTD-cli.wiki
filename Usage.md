@@ -23,7 +23,7 @@ If you don't want or don't have the time to read the forgettinGTD ruleset, here 
 Parameters
 ==========
 
-Paramters are optional and can be combined. They change the overall behaviour of the script.
+Parameters are optional and can be combined. They change the overall behaviour of the script.
 
     -c
       Color mode
@@ -38,12 +38,15 @@ Paramters are optional and can be combined. They change the overall behaviour of
      -v
        Verbose mode turns on confirmation messages
      -vv
-       Extra verbose mode prints some debugging information and additional help text
+       Extra verbose mode prints some debugging information 
+       and additional help text
      -V
        Displays version, license and credits
 
 Actions
 =======
+
+Actions are performed on the tasks and/or files which are mentioned in the subsequent commandline arguments. Also actions can have optional parameters.
 
 Mark task as done
 -----------------
