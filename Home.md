@@ -1,4 +1,4 @@
-Forgetting Things Done (FTD) is a set of rules allowing you to handle the [Getting Things Done (GTD)](http://de.wikipedia.org/wiki/Getting_Things_Done) workflows solely using a text editor and a file manager. 
+Forgetting Things Done (FTD) is a set of rules allowing you to handle the [Getting Things Done (GTD)](http://de.wikipedia.org/wiki/Getting_Things_Done) workflows solely using a file manager. 
 
 cli
 ---
