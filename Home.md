@@ -1,4 +1,4 @@
-forgettinGTD (forgettinG Things Done) is a set of rules allowing you to handle the [GTD (getting things done)](http://de.wikipedia.org/wiki/Getting_Things_Done) workflows solely using a text editor and a file explorer. 
+forgettinGTD (forgettinG Things Done) is a set of rules allowing you to handle the [GTD (getting things done)](http://de.wikipedia.org/wiki/Getting_Things_Done) workflows solely using a text editor and a file manager. 
 
 cli
 ---
