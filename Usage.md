@@ -29,16 +29,16 @@ Parameters are optional and can be combined. They change the overall behaviour o
       Forces actions without confirmation or interactive input
     -h
       Display a short help message; same as action "shorthelp"
-     -p
+    -p
        Plain mode turns off colors
-     -e
+    -e
        Emulates the actions taken by the script without doing any modification
-     -v
+    -v
        Verbose mode turns on confirmation messages
-     -vv
+    -vv
        Extra verbose mode prints some debugging information 
        and additional help text
-     -V
+    -V
        Displays version, license and credits
 
 Actions
